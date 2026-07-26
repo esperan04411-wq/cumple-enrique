@@ -1,0 +1,455 @@
+*{
+    margin:0;
+    padding:0;
+    box-sizing:border-box;
+}
+
+body{
+
+    background:#efe7da;
+
+    font-family:Poppins,sans-serif;
+
+}
+
+.portada{
+
+    min-height:100vh;
+
+    display:flex;
+
+    flex-direction:column;
+
+    align-items:center;
+
+    justify-content:center;
+
+    padding:25px;
+
+}
+
+.titulo{
+
+    width:95%;
+
+    max-width:390px;
+
+    margin-bottom:25px;
+
+}
+
+.polaroid{
+
+    position:relative;
+
+    width:250px;
+
+    background:white;
+
+    padding:12px 12px 25px;
+
+    border-radius:6px;
+
+    box-shadow:0 10px 20px rgba(0,0,0,.20);
+
+    transform:rotate(-4deg);
+
+    margin-bottom:35px;
+
+}
+
+.polaroid img{
+
+    width:100%;
+
+    border-radius:3px;
+
+}
+
+.polaroid h3{
+
+    margin-top:15px;
+
+    text-align:center;
+
+    font-family:'Patrick Hand',cursive;
+
+    font-size:28px;
+
+}
+
+.polaroid p{
+
+    text-align:center;
+
+    color:#666;
+
+    margin-top:5px;
+
+    font-size:15px;
+
+}
+
+.cinta{
+
+    position:absolute;
+
+    width:95px;
+
+    height:28px;
+
+    background:rgba(255,255,255,.6);
+
+    top:-12px;
+
+    left:50%;
+
+    transform:translateX(-50%) rotate(-6deg);
+
+    backdrop-filter:blur(3px);
+
+}
+
+.menu{
+
+    width:100%;
+    max-width:360px;
+
+    display:flex;
+    flex-direction:column;
+
+    gap:22px;
+
+}
+
+.tarjeta{
+
+    position:relative;
+
+    background:#fffaf2;
+
+    border-radius:18px;
+
+    padding:25px;
+
+    box-shadow:0 12px 25px rgba(0,0,0,.15);
+
+    cursor:pointer;
+
+    transition:.35s;
+
+    border:2px solid #e7dcc9;
+
+}
+
+.tarjeta:hover{
+
+    transform:translateY(-8px) scale(1.02);
+
+    box-shadow:0 20px 35px rgba(0,0,0,.20);
+
+}
+
+.icono{
+
+    font-size:50px;
+
+    text-align:center;
+
+    margin-bottom:15px;
+
+}
+
+.tarjeta h2{
+
+    font-family:'Cormorant Garamond', serif;
+
+    font-size:32px;
+
+    letter-spacing:2px;
+
+    text-transform:uppercase;
+
+    color:#4b3425;
+
+    text-align:center;
+
+    margin-bottom:12px;
+
+}
+
+.tarjeta span{
+
+    display:block;
+
+    text-align:center;
+
+    font-family:'Patrick Hand', cursive;
+
+    font-size:20px;
+
+    color:#6b625b;
+
+    line-height:28px;
+
+    margin-bottom:18px;
+
+}
+
+/* Cinta adhesiva */
+
+.tarjeta::before{
+
+    content:"";
+
+    position:absolute;
+
+    width:90px;
+
+    height:22px;
+
+    background:rgba(255,255,255,.65);
+
+    top:-10px;
+
+    left:50%;
+
+    transform:translateX(-50%) rotate(-5deg);
+
+    border-radius:3px;
+
+}
+
+/* Álbum */
+
+.amigos{
+
+    background:linear-gradient(#efe2c7,#e2d0ae);
+
+}
+
+/* Carta */
+
+.espe{
+
+    background:linear-gradient(#fff8fa,#ffe8f0);
+
+}
+
+.pie{
+
+    width:100%;
+
+    text-align:center;
+
+    margin-top:30px;
+
+    margin-bottom:20px;
+
+    font-family:'Patrick Hand', cursive;
+
+    font-size:20px;
+
+    color:#8a7d73;
+
+}
+
+.linea{
+
+    width:70%;
+
+    height:2px;
+
+    background:#d8c6a6;
+
+    margin:0 auto 18px;
+
+    border-radius:10px;
+
+}
+
+/* =========================
+   ÁLBUM DE RECUERDOS
+========================= */
+
+#album{
+    display:none;
+    padding:25px 18px 60px;
+    background:#f7f1e6;
+}
+
+.capitulo{
+    background:#fffdf8;
+    border-radius:24px;
+    padding:35px 22px;
+    margin-bottom:28px;
+    box-shadow:0 10px 25px rgba(0,0,0,.12);
+    border:2px solid #eadfcb;
+    text-align:center;
+}
+
+.capitulo h2{
+    font-family:'Cormorant Garamond', serif;
+    font-size:22px;
+    color:#8a6f52;
+    letter-spacing:1px;
+    margin-bottom:8px;
+}
+
+.capitulo h1{
+    font-family:'Cormorant Garamond', serif;
+    font-size:38px;
+    color:#4b3425;
+    margin-bottom:10px;
+}
+
+.capitulo p{
+    font-family:'Patrick Hand', cursive;
+    font-size:22px;
+    color:#6f6258;
+    line-height:1.5;
+    margin-top:10px;
+}
+
+/* Botón siguiente recuerdo */
+
+.siguiente{
+    display:inline-flex;
+    align-items:center;
+    gap:10px;
+    margin-top:22px;
+    padding:14px 22px;
+    border-radius:999px;
+    background:#f1e2c8;
+    border:2px solid #d7b98c;
+    color:#4b3425;
+    font-weight:600;
+    text-decoration:none;
+    transition:.25s;
+}
+
+.siguiente:hover{
+    transform:translateY(-2px);
+    background:#ead4ab;
+}
+
+#album{
+    display:none;
+    padding:25px 18px 60px;
+    background:#f7f1e6;
+}
+
+#album{
+    display:none;
+    padding:20px;
+    background:#f5efe4;
+}
+
+.capitulo{
+    min-height:100vh;
+    padding:40px 20px;
+    display:flex;
+    flex-direction:column;
+    align-items:center;
+    justify-content:center;
+    text-align:center;
+}
+
+.capitulo h2{
+    font-family:'Cormorant Garamond', serif;
+    color:#8a6d4f;
+    font-size:24px;
+    margin-bottom:10px;
+}
+
+.capitulo h1{
+    font-family:'Patrick Hand', cursive;
+    font-size:42px;
+    color:#4b3425;
+    margin-bottom:20px;
+}
+
+.frase{
+    font-family:'Patrick Hand', cursive;
+    font-size:22px;
+    color:#6b625b;
+    margin-bottom:25px;
+}
+
+.carrusel{
+    width:100%;
+    max-width:360px;
+    display:flex;
+    gap:14px;
+    overflow-x:auto;
+    scroll-snap-type:x mandatory;
+    padding-bottom:12px;
+    margin-bottom:25px;
+}
+
+.carrusel img{
+    width:260px;
+    height:340px;
+    object-fit:cover;
+    border-radius:18px;
+    box-shadow:0 10px 20px rgba(0,0,0,.18);
+    scroll-snap-align:center;
+    flex-shrink:0;
+}
+
+.mensaje{
+    max-width:360px;
+    background:#fffaf2;
+    border-radius:18px;
+    padding:18px;
+    box-shadow:0 8px 18px rgba(0,0,0,.10);
+    font-family:'Patrick Hand', cursive;
+    font-size:22px;
+    color:#5f5146;
+    line-height:1.6;
+    margin-bottom:24px;
+}
+
+.siguiente{
+    display:inline-block;
+    padding:14px 22px;
+    border-radius:999px;
+    background:#e8d7bb;
+    color:#4b3425;
+    text-decoration:none;
+    font-weight:600;
+    box-shadow:0 6px 14px rgba(0,0,0,.12);
+}
+
+.final{
+    background:#fff8ef;
+    border-radius:24px;
+}
+
+#espeAlbum{
+    display:none;
+    background:#fff8f6;
+}
+
+#espeAlbum .capitulo{
+    min-height:100vh;
+}
+
+.volver{
+    margin-top:30px;
+    padding:15px 35px;
+    border:none;
+    border-radius:50px;
+    background:#6d4c41;
+    color:white;
+    font-size:18px;
+    font-family:'Poppins', sans-serif;
+    cursor:pointer;
+    transition:.3s;
+    box-shadow:0 6px 15px rgba(0,0,0,.2);
+}
+
+.volver:hover{
+    transform:translateY(-3px);
+    background:#5a3d34;
+}
